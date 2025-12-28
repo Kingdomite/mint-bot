@@ -1,0 +1,37 @@
+{
+  "wallet": {
+    "privateKey": "LOAD_FROM_ENV"
+  },
+  "rpc": {
+    "url": "LOAD_FROM_ENV",
+    "chainId": "LOAD_FROM_ENV"
+  },
+  "contract": {
+    "address": "LOAD_FROM_ENV",
+    "mintFunction": "mint",
+    "mintPrice": "LOAD_FROM_ENV",
+    "maxMintPerWallet": "LOAD_FROM_ENV",
+    "mintAmount": 1
+  },
+  "whitelist": {
+    "enabled": false,
+    "address": null,
+    "merkleProof": []
+  },
+  "timing": {
+    "startTime": 0
+  },
+  "gas": {
+    "strategy": "eip1559",
+    "priorityFeeGwei": 2,
+    "maxFeePerGasGwei": 100,
+    "gasLimit": 200000,
+    "maxRetries": 3,
+    "retryDelayMs": 1000
+  },
+  "monitoring": {
+    "blockCheckIntervalMs": 500,
+    "pollRpc": true
+  }
+}
+
